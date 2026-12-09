@@ -1,0 +1,18 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "$input | & 'C:\\Program Files\\Git\\bin\\bash.exe' 'C:/Srinivas/Certificates_Master/Learning/Snowflake/Snowflake_GenAI_Certification/sfguide-data-engineering-with-coco/.cortex/plugins/coco-de-guide/hooks/validate-bash.sh'; exit $LASTEXITCODE",
+            "timeout": 30,
+            "enabled": true,
+            "statusMessage": "Checking for production dbt runs..."
+          }
+        ]
+      }
+    ]
+  }
+}

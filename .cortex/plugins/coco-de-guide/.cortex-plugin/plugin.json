@@ -1,0 +1,11 @@
+{
+  "name": "coco-de-guide",
+  "version": "1.0.0",
+  "description": "Data engineering guide plugin for the TPCH dbt project on Snowflake",
+  "author": {
+    "name": "me"
+  },
+  "skills": "./skills",
+  "agents": "./agents",
+  "hooks": "./hooks/hooks.json"
+}
